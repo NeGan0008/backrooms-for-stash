@@ -76,7 +76,7 @@ Backrooms is **free to use** with no time limits on core playback, tagging, and 
 2. Make sure **Stash** is running on your PC.
 3. Run **`Backrooms.exe`** (or **`Start Backrooms.bat`**).
 4. Open the displayed local URL (`http://<your-pc-ip>:8888`) on your phone's browser and sign in with your Stash credentials.
-   - *Tip: On iOS Safari or Android Chrome, tap **Add to Home Screen** for a full-screen app experience.*
+   - *Recommended: On iOS Safari or Android Chrome, tap **Add to Home Screen** for a full-screen app experience.*
 
 ---
 
