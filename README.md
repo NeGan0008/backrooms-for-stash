@@ -6,10 +6,10 @@
 
 ## Key Modules
 
-1. **Hub** — Unified dashboard for launching Watch, Studio, Add Scenes, themes, and host utilities.
+1. **Hub** — Unified dashboard for launching Watch, Studio, themes, and host utilities.
 2. **Watch** — Mobile-optimized media viewer with gesture controls (2× hold-to-speed, double-tap seek, pinch-to-zoom, swipe-back), library browse/search, and full-screen gallery viewer.
 3. **Studio** — Touch-friendly metadata editor with Stash-Box scraping, frame-accurate scene marker creation, and gallery linking.
-4. **Add Scenes** — Streamlined video ingest pipeline from phone upload (or remote download) straight into your Stash library.
+4. **Add Scenes** — Streamlined video ingest pipeline from phone upload (or remote download) straight into your Stash library. *(Present inside Studio)*
 
 ---
 
