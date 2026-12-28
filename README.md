@@ -41,7 +41,7 @@ Backrooms is **free to use** with no time limits on core playback, tagging, and 
 ## Detailed Features
 
 ### 1. Hub (Control Center)
-- **Single Entry Point:** Access Watch, Studio, and Add Scenes from one clean mobile dashboard.
+- **Single Entry Point:** Access Watch and Studio from one clean mobile dashboard.
 - **Themes & Liquid Glass (Pro):** Switch between Obsidian, OLED Black, Midnight, and custom accents—or enable translucent iOS Liquid Glass styling.
 - **Privacy Mode (Pro):** One-tap media blur, discreet lock-screen metadata, and Lorem text masking for safe browsing or screenshots.
 - **Host Controls (Pro):** Remotely shut down your host PC (with 15s cancel timer) or switch between **Cloudflare One** and **Tailscale** directly from your phone.
