@@ -38,7 +38,32 @@ Backrooms is **free to use** with no time limits on core playback, tagging, and 
 > **[Get Backrooms Pro →](https://checkout.dodopayments.com/buy/pdt_0Nv5M7qyAvlsJw2GKGAWL)** *(One-time purchase · 1-PC transferable license)*
 
 ---
+## Detailed Features
 
+### 1. Hub (Control Center)
+- **Single Entry Point:** Access Watch, Studio, and Add Scenes from one clean mobile dashboard.
+- **Themes & Liquid Glass (Pro):** Switch between Obsidian, OLED Black, Midnight, and custom accents—or enable translucent iOS Liquid Glass styling.
+- **Privacy Mode (Pro):** One-tap media blur, discreet lock-screen metadata, and Lorem text masking for safe browsing or screenshots.
+- **Host Controls (Pro):** Remotely shut down your host PC (with 15s cancel timer) or switch between **Cloudflare One** and **Tailscale** directly from your phone.
+
+### 2. Watch (Mobile Streaming & Galleries)
+- **Gesture-Driven Player:** Tap-hold anywhere for **2× speed**, double-tap left/right to seek ±10s, pinch-to-zoom, swipe-to-dismiss, and sprite scrub previews.
+- **Library & Drill-Downs:** Browse scenes, performers, studios, tags, and galleries with custom sorting, live search, and instant preview clips on hover/swipe.
+- **Scroll / Reels Feed (Pro):** Vertical full-screen swipe feed mixing scenes and images with pinch-zoom.
+- **Gallery Viewer & Music (Pro):** Vertical continuous photo viewer with swipe/pinch lightbox, **ZIP downloads**, and shuffled background audio from your Music folder.
+- **Card Customizer & Tag Filters (Pro):** Customize every badge/title/vignette corner on Video & Performer cards and pin favorite tag filter pills inside Performer/Studio pages.
+- **O-Cup & O Stats Analytics (Pro):** Monthly & yearly tournament tracker plus detailed streaks, 12-month charts, and peak-time analytics.
+
+### 3. Studio (Mobile Tagging & Scraping)
+- **Scene Scraper & Editor:** Auto-match fingerprints or search **Stash Box**, compare cover previews, edit titles/dates/performers/studios/tags, and batch-edit multiple scenes.
+- **Frame-Accurate Scene Markers:** Scrub with `.1s` / `1s` / `10s` step controls, mark start/end ranges, and save directly to Stash *(10 saves/24h on Free, unlimited on Pro)*.
+- **Gallery Linker & Downloader (Pro):** Download galleries straight to your chosen Stash folder, auto-scan, and link scenes + metadata in one tap.
+
+### 4. Add Scenes (Ingest & GPU Transcoding Pipeline)
+- **Free 1-Page Direct Mode:** Upload from your phone straight into your Stash library folder with automatic Stash scan and customizable thumbnail/preview/sprite generation.
+- **Full 3-Step Pipeline & Editor (Pro):** Trim intro/outro, cut out multiple middle sections cleanly, and pick per-clip Codec & CQ while editing.
+- **Staged Batch Encoding & Video Merge (Pro):** Prep multiple videos with individual trims/cuts/CQs and encode sequentially via **NVENC / QuickSync / AMF / CPU**, or **Lossless / Auto-Fit Merge** multiple clips without exceeding combined original size.
+- **Batch Import & JDownloader 2 (Pro):** Import multiple processed scenes in one single Stash scan + media generation pass, or send links straight to **JDownloader 2** on your PC.
 ## Quick Start (Windows)
 
 ### Requirements
