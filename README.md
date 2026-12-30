@@ -1,6 +1,6 @@
 # Backrooms — Mobile Companion & Video Pipeline for Stash
 
-**Backrooms** is a fast, responsive companion web interface and media workflow hub for [Stash](https://github.com/stashapp/stash). Built to feel native on **phones, iPads, tablets, and desktop browsers** over local Wi-Fi, Tailscale, or Cloudflare, it gives you a feature-packed streaming player, effortless metadata/marker editor, and GPU-accelerated video ingest pipeline—all from one lightweight Windows app.
+**Backrooms** is a fast, responsive companion web interface and media workflow hub for [Stash](https://github.com/stashapp/stash). Built to feel native on **iPhones, iPads, Tablets and Android Phone** over local Wi-Fi, Tailscale, or Cloudflare, it gives you a feature-packed streaming player, effortless metadata/marker editor, and GPU-accelerated video ingest pipeline—all from one lightweight Windows app.
 
 ---
 
@@ -60,18 +60,18 @@ Backrooms is **free to use** with no time limits on core playback, tagging, and 
 - **Library & Drill-Downs:** Browse scenes, performers, studios, tags, and galleries with custom sorting, live search, and instant preview clips on hover/swipe.
 - **Scroll / Reels Feed (Pro):** Vertical full-screen swipe feed mixing scenes and images with pinch-zoom.
 - **Smooth Gallery Viewer & Music (Pro):** Continuous vertical photo viewer with swipe/pinch lightbox, **ZIP downloads**, and shuffled background audio from your Music folder.
-- **Card Customizer & Tag Filters (Pro):** Customize every badge/title/vignette corner on Video & Performer cards, build custom Home lists, and pin favorite tag filter pills inside Performer/Studio pages.
+- **Card Customizer & Tag Filters (Pro):** Customize every badge/title/vignette corner on Scene & Performer cards, build custom Home lists, and pin favorite tag filter pills inside Performer/Studio pages.
 - **O-Cup & O Stats Analytics (Pro):** Monthly & yearly tournament tracker plus detailed streaks, 12-month charts, and peak-time analytics.
 
 ### 3. Studio (Touch-First Tagging & Scraping)
 - **Effortless Metadata Editing:** Built specifically to replace Stash's cramped mobile editing flow—auto-match fingerprints or search **Stash Box**, compare cover previews side-by-side, edit titles/dates/performers/studios/tags cleanly, and batch-edit multiple scenes.
 - **Frame-Accurate Scene Markers:** Landscape split view + portrait controls with `.1s` / `1s` / `10s` step buttons, start/end range marking, and direct save to Stash *(10 saves/24h on Free, unlimited on Pro)*.
-- **Gallery Linker & Downloader (Pro):** Download galleries straight to your chosen Stash folder, auto-scan, and link scenes + metadata in one tap.
+- **Gallery Linker & Downloader (Pro):** Download galleries straight to your chosen Stash folder, auto-scan, and link scenes + metadata in one tap *(requires `gallery-dl`)*.
 
 ### 4. Add Scenes (Ingest & GPU Transcoding Pipeline)
 - **Free 1-Page Direct Mode:** Upload from your phone or tablet straight into your Stash library folder with automatic Stash scan and customizable thumbnail/preview/sprite generation.
 - **Full 3-Step Pipeline & Editor (Pro):** Trim intro/outro, cut out multiple middle sections cleanly, and pick per-clip Codec & CQ while editing (with sticky split-screen landscape mode).
-- **Staged Batch Encoding & Video Merge (Pro):** Prep multiple videos with individual trims/cuts/CQs and encode sequentially via **NVENC / QuickSync / AMF / CPU**, or **Lossless / Auto-Fit Merge** multiple clips without exceeding combined original size.
+- **Staged Batch Encoding & Video Merge (Pro):** Prep multiple videos with individual trims/cuts/CQs and encode sequentially via **NVENC / QuickSync / AMF / CPU**, or **Lossless / Auto-Fit Merge** multiple clips without exceeding combined original size *(requires `FFmpeg`)*.
 - **Batch Import & JDownloader 2 (Pro):** Import multiple processed scenes in one single Stash scan + media generation pass, or send links straight to **JDownloader 2** on your PC.
 
 ---
@@ -80,14 +80,17 @@ Backrooms is **free to use** with no time limits on core playback, tagging, and 
 
 ### Requirements
 - **Windows 10 / 11** PC running **Stash**
-- **FFmpeg & FFprobe** in `PATH` *(required for encoding, trimming/cutting, and merging)*
 - Phone, iPad, tablet, or browser on the **same Wi-Fi** (or connected via Tailscale / Cloudflare)
+- **Pro Features Only** *(not required for Free mode — auto-installed via `Setup_Tools.bat` or detected from `bin\` / `PATH`)*:
+  - **FFmpeg & FFprobe** — required for Pro video encoding, trimming/cutting, and Auto-Fit merging
+  - **gallery-dl** — required for the Pro Gallery Downloader
 
 ### Setup
-1. Download the latest release from the **[Releases](https://github.com/<your-username>/backrooms/releases)** page and extract it to a folder.
+1. Download the latest release `.zip` from the **[Releases](https://github.com/<your-username>/backrooms/releases)** page and extract the entire **`Backrooms`** folder to a permanent location (e.g. `C:\Backrooms` or `Documents\Backrooms`).
 2. Make sure **Stash** is running on your PC.
-3. Run **`Backrooms.exe`** (or **`Start Backrooms.bat`**).
-4. Open the displayed local URL (`http://<your-pc-ip>:8888`) on your phone, tablet, or browser and sign in with your Stash credentials.
+3. *(Optional — Pro features only)* Double-click **`Setup_Tools.bat`** once to automatically check and download **FFmpeg** and **gallery-dl** into the `bin\` folder. Free users can skip this step.
+4. Run **`Backrooms.exe`**.
+5. Open the displayed local URL (`http://<your-pc-ip>:8888`) on your phone, tablet, or browser and sign in with your Stash credentials.
    - *Recommended: On iOS Safari or Android Chrome, tap **Add to Home Screen** for a full-screen app experience.*
 
 ---
