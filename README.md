@@ -75,6 +75,59 @@ Backrooms is **free to use** with no time limits on core playback, tagging, and 
 - **Batch Import & JDownloader 2 (Pro):** Import multiple processed scenes in one single Stash scan + media generation pass, or send links straight to **JDownloader 2** on your PC.
 
 ---
+## Quick Start (Docker / Linux / Unraid / NAS)
+
+The Docker edition comes as a compiled Linux binary with **`ffmpeg`**, **`ffprobe`**, and **`gallery-dl`** pre-installed.
+
+1. Save this as **`docker-compose.yml`**:
+
+```yaml
+services:
+  backrooms:
+    image: ghcr.io/negan0008/backrooms:latest
+    container_name: backrooms
+    restart: unless-stopped
+    ports:
+      - "8888:8888"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      - STASH_URL=http://host.docker.internal:9999   # Or your Stash IP/URL, e.g. http://stash:9999
+      - HUB_PORT=8888
+      - BACKROOMS_DATA_DIR=/data
+      # Optional defaults (can also be changed inside Backrooms UI):
+      # - STASH_SCENES_DIR=/scenes
+      # - STASH_GALLERIES_DIR=/galleries
+      # - DEFAULT_ENCODER_BACKEND=libx265          # or hevc_nvenc / hevc_qsv / libx264
+    volumes:
+      - ./data:/data
+      # Uncomment & map to match your Stash library paths:
+      # - /path/to/your/scenes:/scenes
+      # - /path/to/your/galleries:/galleries
+    # --- Optional Intel QuickSync GPU passthrough ---
+    # devices:
+    #   - /dev/dri:/dev/dri
+    # --- Optional NVIDIA NVENC GPU passthrough (requires NVIDIA Container Toolkit) ---
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu, video]
+```
+
+2. Start the container:
+
+```bash
+docker compose up -d
+```
+
+3. Open **`http://<your-server-ip>:8888`** on your phone, tablet, or browser and sign in with your Stash credentials.
+
+> **Notes:**
+> - All config, your **Backrooms Pro** license, queued videos (`New/`), and `Music/` persist inside `./data` across container updates.
+> - Windows-only features (Remote PC Shutdown, Windows Recycle Bin, Cloudflare/Tailscale `.exe` switcher, and the local `JDownloader2.exe` launcher) are not included in Docker. Remote **My.JDownloader** queue control works normally.
 
 ## Quick Start (Windows)
 
