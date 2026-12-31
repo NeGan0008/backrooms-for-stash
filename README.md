@@ -126,7 +126,6 @@ docker compose up -d
 3. Open **`http://<your-server-ip>:8888`** on your phone, tablet, or browser and sign in with your Stash credentials.
 
 > **Notes:**
-> - All config, your **Backrooms Pro** license, queued videos (`New/`), and `Music/` persist inside `./data` across container updates.
 > - Windows-only features (Remote PC Shutdown, Windows Recycle Bin, Cloudflare/Tailscale `.exe` switcher, and the local `JDownloader2.exe` launcher) are not included in Docker. Remote **My.JDownloader** queue control works normally.
 
 ## Quick Start (Windows)
